@@ -61,6 +61,16 @@ Created by Timbaland and Swizz Beatz during the COVID-19 pandemic (March 2020).
 | 42 | Omarion vs Mario + Bobby V & Ray J vs Sammie & Pleasure P | Jun 23, 2022 | "NIGHT OF R&B" | 500K | N/A |
 | 43 | Luny Tunes vs DJ Nelson | Jul 17, 2022 | "SALUTE TO LATIN PRODUCERS" | N/A | N/A |
 
+## Season 3: The Return (October 2025 - Present)
+
+After a 3-year hiatus since July 2022, Verzuz returned for its third season in October 2025, bringing the series back to both streaming and live audiences. Details on individual matchups are still being documented as the season progresses.
+
+| # | Matchup | Date | Category | Viewers | Winner |
+|---|---------|------|----------|---------|--------|
+| 44 | TBD | Oct 2025 | TBD | TBD | TBD |
+
+*Season 3 data will be updated as matchups are confirmed and aired.*
+
 ## Notable Moments
 - Teddy Riley's technical difficulties became legendary memes
 - Brandy vs Monica: First to break 1M concurrent viewers, settled years of "catfight" rumors

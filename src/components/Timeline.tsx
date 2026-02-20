@@ -7,6 +7,7 @@ const eraMatchups = {
   quarantine: matchups.filter((m) => m.era === 'quarantine'),
   'in-studio': matchups.filter((m) => m.era === 'in-studio'),
   season2: matchups.filter((m) => m.era === 'season2'),
+  season3: matchups.filter((m) => m.era === 'season3'),
 }
 
 export default function Timeline() {
@@ -25,7 +26,7 @@ export default function Timeline() {
           </div>
           <h2 className="font-black tracking-tighter text-white" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>
             All{' '}
-            <span className="text-gradient-gold">43</span>{' '}
+            <span className="text-gradient-gold">44+</span>{' '}
             Matchups
           </h2>
           <p className="text-white/30 text-sm md:text-base mt-4 max-w-xl mx-auto leading-relaxed">

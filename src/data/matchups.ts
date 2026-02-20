@@ -7,7 +7,7 @@ export type Matchup = {
   viewers: string | number
   viewerCount: number // numeric for counter animations
   winner: string
-  era: 'quarantine' | 'in-studio' | 'season2'
+  era: 'quarantine' | 'in-studio' | 'season2' | 'season3'
   special?: string
 }
 
@@ -58,6 +58,8 @@ export const matchups: Matchup[] = [
   { id: 41, artist1: '8Ball & MJG', artist2: 'UGK', date: 'May 26, 2022', category: 'Hip Hop', viewers: 'TBD', viewerCount: 0, winner: 'N/A', era: 'season2' },
   { id: 42, artist1: 'Omarion vs Mario + Bobby V & Ray J', artist2: 'Sammie & Pleasure P', date: 'Jun 23, 2022', category: 'R&B', viewers: '500K', viewerCount: 500000, winner: 'N/A', era: 'season2', special: 'NIGHT OF R&B' },
   { id: 43, artist1: 'Luny Tunes', artist2: 'DJ Nelson', date: 'Jul 17, 2022', category: 'Latin', viewers: 'N/A', viewerCount: 0, winner: 'N/A', era: 'season2', special: 'SALUTE TO LATIN PRODUCERS' },
+  // Season 3: The Return (2025)
+  { id: 44, artist1: 'TBD', artist2: 'TBD', date: 'Oct 2025', category: 'TBD', viewers: 'TBD', viewerCount: 0, winner: 'TBD', era: 'season3', special: 'THE RETURN — Season 3 Premiere' },
 ]
 
 export type Era = {
@@ -93,6 +95,14 @@ export const eras: Era[] = [
     dates: 'November 2020 – July 2022',
     gradient: 'from-[#0a0a0a] via-[#0a0014] to-[#0a0a0a]',
     textColor: 'text-[#8b0000]',
+  },
+  {
+    id: 'season3',
+    label: 'Season 3',
+    subtitle: 'The Return',
+    dates: 'October 2025 – Present',
+    gradient: 'from-[#0a0a0a] via-[#001a0a] to-[#0a0a0a]',
+    textColor: 'text-emerald-400',
   },
 ]
 
@@ -148,8 +158,8 @@ export const notableMoments = [
 ]
 
 export const stats = [
-  { label: 'Total Matchups', value: 43, suffix: '' },
+  { label: 'Total Matchups', value: 44, suffix: '+' },
   { label: 'Peak Viewers', value: 6, suffix: 'M+', note: 'Ashanti vs Keyshia Cole' },
   { label: 'First to 1M', value: 1.4, suffix: 'M', note: 'Brandy vs Monica' },
-  { label: 'Years of Verzuz', value: 2, suffix: '+' },
+  { label: 'Years of Verzuz', value: 5, suffix: '+' },
 ]
